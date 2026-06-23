@@ -2,8 +2,7 @@
 PlantVillage/
 train_val_test/
 
-# Model file
-*.h5
+
 
 # Virtual environment
 .venv/
